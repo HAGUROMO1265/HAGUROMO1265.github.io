@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>¡Feliz Cumpleaños!</title>
+</head>
+<body>
+    <div class="container">
+        <h1 class="message">¡Feliz Cumpleaños! Hermana Jhovana 🎉</h1>
+        
+        <div style="display: flex; align-items: center; justify-content: center;">
+            <div class="image-gallery left">
+                <img src="nomo.JPG" alt="Family Photo 1" class="gallery-image">
+                <img src="jovi.jpg" alt="Family Photo 2" class="gallery-image">
+            </div>
+            <div class="cake-container">
+                <div class="cake">
+                    <div class="layer layer3">
+                        <div class="frosting"></div>
+                        <div class="candles">
+                            <div class="candle" onclick="showMessage()">
+                                <div class="flame"></div>
+                            </div>
+                            <div class="candle" onclick="showMessage()">
+                                <div class="flame"></div>
+                            </div>
+                            <div class="candle" onclick="showMessage()">
+                                <div class="flame"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="layer layer2">
+                        <div class="frosting"></div>
+                    </div>
+                    <div class="layer layer1">
+                        <div class="frosting"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="image-gallery">
+                <img src="año.jpg" alt="Family Photo 4" class="gallery-image">
+                <img src="chuki.jpg" alt="Family Photo 5" class="gallery-image">
+            </div>
+        </div>
+
+        <button class="button" onclick="celebrate()">¡Celebrar! 🎊</button>
+    </div>
+    <div class="special-message" id="specialMessage">
+        <h2>💖 Para mi querida hermana 💖</h2>
+        <p>Que la pases bien este día, querida hermana. Eres especial y mereces toda la felicidad del mundo. ¡Disfruta tu día al máximo! 🎂✨</p>
+        <button class="close-btn" onclick="closeMessage()">Gracias 💕</button>
+    </div>
+    <script src="años.js"></script>
+</body>
+</html>
